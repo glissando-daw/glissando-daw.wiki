@@ -12,6 +12,7 @@
 - [GridSound DAW][gridsound]
 - [Amped Studio 2][amped-studio-2]
 - [Web Audio Modules][web-audio-modules]
+- [LMMS][lmms]
 
 <!-- References -->
 [mdn-web-audio-api-docs]: https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
@@ -28,3 +29,4 @@
 [gridsound]: https://github.com/gridsound/daw
 [amped-studio-2]: https://ampedstudio.com/
 [web-audio-modules]: https://www.webaudiomodules.org/
+[lmms]: https://github.com/LMMS/lmms
