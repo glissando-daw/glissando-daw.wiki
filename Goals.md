@@ -7,4 +7,5 @@
 
 # Long term
 
+## Convert app into a PWA
 ## Make app decentralized
