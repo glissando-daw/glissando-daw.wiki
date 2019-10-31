@@ -7,5 +7,6 @@
 
 # Long term
 
+## Add AudioWorklet support to Firefox
 ## Convert app into a PWA
 ## Make app decentralized
