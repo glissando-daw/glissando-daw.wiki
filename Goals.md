@@ -1,6 +1,6 @@
 # Short term
 
-## Use WebAudio from WebAssembly
+## Use the Web Audio APIs from WebAssembly
 ## Write synth plugin in Rust
 ## Write delay plugin in C++
 ## UI design
