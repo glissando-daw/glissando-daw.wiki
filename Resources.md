@@ -15,6 +15,7 @@
 - [LMMS][lmms]
 - [A re-introduction to JavaScript (JS tutorial)][a_re-introduction_to_JavaScript]
 - [Inheritance and the prototype chain][inheritance_and_the_prototype_chain]
+- [You Don't Know: JS][ydkjs]
 
 <!-- References -->
 [mdn-web-audio-api-docs]: https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
@@ -34,3 +35,4 @@
 [lmms]: https://github.com/LMMS/lmms
 [a_re-introduction_to_JavaScript]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
 [inheritance_and_the_prototype_chain]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain
+[ydkjs]: https://github.com/getify/You-Dont-Know-JS
