@@ -1,18 +1,41 @@
+# Web Audio
+
 - [MDN Web Audio API Docs][mdn-web-audio-api-docs]
 - [MDN Web Audio Examples][mdn-web-audio-examples]
+
+# Rust
+
+- [The Rust Programming Language][the-rust-programming-language]
+
+# WebAssembly
+
 - [WebAssembly][web-assembly]
 - [MDN WebAssembly Docs][mdn-webassembly-docs]
 - [Awesome Wasm][awesome-wasm]
-- [The Rust Programming Language][the-rust-programming-language]
 - [Rust 🦀 and WebAssembly 🕸][rust-and-webassembly]
+
+# VSTs
+
 - [Steinberg Developers][steinberg-developers]
 - [vst-rs][vst-rs]
 - [The JUCE cross-platform C++ framework][juce]
-- [Web MIDI API][web-midi-api]
+
+# DAWs
+
 - [GridSound DAW][gridsound]
 - [Amped Studio 2][amped-studio-2]
-- [Web Audio Modules][web-audio-modules]
 - [LMMS][lmms]
+
+# MIDI
+
+- [Web MIDI API][web-midi-api]
+
+# Other
+
+- [Web Audio Modules][web-audio-modules]
+
+# JS
+
 - [A re-introduction to JavaScript (JS tutorial)][a_re-introduction_to_JavaScript]
 - [Inheritance and the prototype chain][inheritance_and_the_prototype_chain]
 - [You Don't Know: JS][ydkjs]
@@ -33,6 +56,6 @@
 [amped-studio-2]: https://ampedstudio.com/
 [web-audio-modules]: https://www.webaudiomodules.org/
 [lmms]: https://github.com/LMMS/lmms
-[a_re-introduction_to_JavaScript]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
-[inheritance_and_the_prototype_chain]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain
+[a_re-introduction_to_JavaScript]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_reintroduction_to_JavaScript
+[inheritance_and_the_prototype_chain]: https://developer.mozilla.org/en-US/docs/Web/JavaScript
 [ydkjs]: https://github.com/getify/You-Dont-Know-JS
