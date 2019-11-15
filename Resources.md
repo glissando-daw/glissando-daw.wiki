@@ -1,3 +1,9 @@
+# JS
+
+- [A re-introduction to JavaScript (JS tutorial)][a_re-introduction_to_JavaScript]
+- [Inheritance and the prototype chain][inheritance_and_the_prototype_chain]
+- [You Don't Know: JS][ydkjs]
+
 # Web Audio
 
 - [MDN Web Audio API Docs][mdn-web-audio-api-docs]
@@ -33,12 +39,6 @@
 # Other
 
 - [Web Audio Modules][web-audio-modules]
-
-# JS
-
-- [A re-introduction to JavaScript (JS tutorial)][a_re-introduction_to_JavaScript]
-- [Inheritance and the prototype chain][inheritance_and_the_prototype_chain]
-- [You Don't Know: JS][ydkjs]
 
 <!-- References -->
 [mdn-web-audio-api-docs]: https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
