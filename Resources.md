@@ -39,6 +39,7 @@
 # Other
 
 - [Web Audio Modules][web-audio-modules]
+- [Soundation][soundation]
 
 <!-- References -->
 [mdn-web-audio-api-docs]: https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
@@ -59,3 +60,4 @@
 [a_re-introduction_to_JavaScript]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_reintroduction_to_JavaScript
 [inheritance_and_the_prototype_chain]: https://developer.mozilla.org/en-US/docs/Web/JavaScript
 [ydkjs]: https://github.com/getify/You-Dont-Know-JS
+[soundation]: https://soundation.com/
