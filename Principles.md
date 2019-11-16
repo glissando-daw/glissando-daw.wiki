@@ -1,0 +1,2 @@
+- Simplicity over complexity (e.g. buildless setup)
+- Leverage the platform (e.g. Web Audio)
