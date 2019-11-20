@@ -57,7 +57,7 @@
 [amped-studio-2]: https://ampedstudio.com/
 [web-audio-modules]: https://www.webaudiomodules.org/
 [lmms]: https://github.com/LMMS/lmms
-[a_re-introduction_to_JavaScript]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_reintroduction_to_JavaScript
+[a_re-introduction_to_JavaScript]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
 [inheritance_and_the_prototype_chain]: https://developer.mozilla.org/en-US/docs/Web/JavaScript
 [ydkjs]: https://github.com/getify/You-Dont-Know-JS
 [soundation]: https://soundation.com/
