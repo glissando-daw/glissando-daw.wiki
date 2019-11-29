@@ -19,6 +19,7 @@
 - [MDN WebAssembly Docs][mdn-webassembly-docs]
 - [Awesome Wasm][awesome-wasm]
 - [Rust 🦀 and WebAssembly 🕸][rust-and-webassembly]
+- [Made with WebAssembly][made-with-webassembly]
 
 # VSTs
 
@@ -61,3 +62,4 @@
 [inheritance_and_the_prototype_chain]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain
 [ydkjs]: https://github.com/getify/You-Dont-Know-JS
 [soundation]: https://soundation.com/
+[made-with-webassembly]: https://madewithwebassembly.com/
