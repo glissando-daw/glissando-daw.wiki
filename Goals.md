@@ -4,6 +4,8 @@
 ## Write synth plugin
 ## Write delay plugin
 ## UI design
+## Electron app?
+## WebRTC MIDI controller
 
 # Long term
 
