@@ -6,6 +6,7 @@
 ## UI design
 ## Electron app?
 ## WebRTC MIDI controller
+## Plugins marketplace
 
 # Long term
 
