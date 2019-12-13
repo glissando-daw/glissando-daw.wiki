@@ -18,3 +18,4 @@
 ## Plugins marketplace
 ## AI music composer
 ## Social platform (SoundCloud clone)
+## Real-time collaboration
