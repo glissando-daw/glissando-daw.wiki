@@ -9,7 +9,7 @@
 
 # Backlog
 
-## Arrangement View à la Ableton Live
+## Clip workflow à la Ableton Live
 ## Add AudioWorklet support to Firefox
 ## Convert app into a PWA
 ## Make app decentralized
