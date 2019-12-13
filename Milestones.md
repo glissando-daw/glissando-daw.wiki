@@ -1,4 +1,4 @@
-# Short term
+# MVP
 
 ## Use the Web Audio APIs from WebAssembly
 ## Write synth plugin
@@ -7,8 +7,9 @@
 ## Architecture design
 ## Sample project
 
-# Long term
+# Backlog
 
+## Arrangement View à la Ableton Live
 ## Add AudioWorklet support to Firefox
 ## Convert app into a PWA
 ## Make app decentralized
