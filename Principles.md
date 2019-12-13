@@ -1,2 +1,3 @@
 - Simplicity over complexity (e.g. buildless setup)
 - Leverage the platform (e.g. Web Audio)
+- Experiment with new technology (e.g. decentralization, etc.)
