@@ -20,6 +20,7 @@
 - [Awesome Wasm][awesome-wasm]
 - [Rust 🦀 and WebAssembly 🕸][rust-and-webassembly]
 - [Made with WebAssembly][made-with-webassembly]
+- [Wasm By Example][wasm-by-example]
 
 # VSTs
 
@@ -63,3 +64,4 @@
 [ydkjs]: https://github.com/getify/You-Dont-Know-JS
 [soundation]: https://soundation.com/
 [made-with-webassembly]: https://madewithwebassembly.com/
+[wasm-by-example]: https://wasmbyexample.dev/
