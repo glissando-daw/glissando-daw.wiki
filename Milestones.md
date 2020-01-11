@@ -1,11 +1,10 @@
 # MVP
 
-## Use the Web Audio APIs from WebAssembly
+## Sample project
+## Architecture design
+## UI design
 ## Write synth plugin
 ## Write delay plugin
-## UI design
-## Architecture design
-## Sample project
 
 # Backlog
 
