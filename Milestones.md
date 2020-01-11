@@ -6,9 +6,12 @@
 ## Write synth plugin
 ## Write delay plugin
 
-# Backlog
+# Post MVP
 
 ## Clip workflow à la Ableton Live
+
+# Backlog
+
 ## Add AudioWorklet support to Firefox
 ## Convert app into a PWA
 ## Make app decentralized
