@@ -9,6 +9,7 @@
 # Post MVP
 
 ## Clip workflow à la Ableton Live
+## More plugins (reverb, sampler, etc.)
 
 # Backlog
 
@@ -21,4 +22,4 @@
 ## AI music composer
 ## Social platform (SoundCloud clone)
 ## Real-time collaboration
-## Version control?
+## Version control
