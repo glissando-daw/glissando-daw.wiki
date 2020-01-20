@@ -22,13 +22,13 @@
 - [Made with WebAssembly][made-with-webassembly]
 - [Wasm By Example][wasm-by-example]
 
-# VSTs
+# VST
 
 - [Steinberg Developers][steinberg-developers]
 - [vst-rs][vst-rs]
 - [The JUCE cross-platform C++ framework][juce]
 
-# DAWs
+# DAW
 
 - [GridSound DAW][gridsound]
 - [Amped Studio 2][amped-studio-2]
