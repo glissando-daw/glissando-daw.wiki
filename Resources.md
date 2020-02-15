@@ -47,6 +47,7 @@
 - [Web Audio Modules][web-audio-modules]
 - [Soundation][soundation]
 - [The Web Audio Conference][web-audio-conf]
+- [Rust Audio][rust-audio]
 
 <!-- References -->
 [mdn-web-audio-api-docs]: https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
@@ -72,3 +73,4 @@
 [wasm-by-example]: https://wasmbyexample.dev/
 [web-audio-conf]: https://webaudioconf.com/
 [learning-synths]: https://learningsynths.ableton.com/en/
+[rust-audio]: https://rust.audio/
