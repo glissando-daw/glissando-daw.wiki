@@ -42,6 +42,7 @@
 
 - [Web Audio Modules][web-audio-modules]
 - [Soundation][soundation]
+- [The Web Audio Conference][web-audio-conf]
 
 <!-- References -->
 [mdn-web-audio-api-docs]: https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
@@ -65,3 +66,4 @@
 [soundation]: https://soundation.com/
 [made-with-webassembly]: https://madewithwebassembly.com/
 [wasm-by-example]: https://wasmbyexample.dev/
+[web-audio-conf]: https://webaudioconf.com/
