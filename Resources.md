@@ -38,6 +38,10 @@
 
 - [Web MIDI API][web-midi-api]
 
+# Synths
+
+- [Learning Synths][learning-synths]
+
 # Other
 
 - [Web Audio Modules][web-audio-modules]
@@ -67,3 +71,4 @@
 [made-with-webassembly]: https://madewithwebassembly.com/
 [wasm-by-example]: https://wasmbyexample.dev/
 [web-audio-conf]: https://webaudioconf.com/
+[learning-synths]: https://learningsynths.ableton.com/en/
