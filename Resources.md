@@ -42,6 +42,14 @@
 
 - [Learning Synths][learning-synths]
 
+# Web Components
+
+- [Web Components][web-components]
+
+# Canvas
+
+- [Canvas API][canvas-api]
+
 # Other
 
 - [Web Audio Modules][web-audio-modules]
@@ -74,3 +82,5 @@
 [web-audio-conf]: https://webaudioconf.com/
 [learning-synths]: https://learningsynths.ableton.com/en/
 [rust-audio]: https://rust.audio/
+[web-components]: https://developer.mozilla.org/en-US/docs/Web/Web_Components
+[canvas-api]: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
