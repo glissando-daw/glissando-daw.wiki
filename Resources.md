@@ -8,10 +8,12 @@
 
 - [MDN Web Audio API Docs][mdn-web-audio-api-docs]
 - [MDN Web Audio Examples][mdn-web-audio-examples]
+- [Web Audio Modules][web-audio-modules]
 
 # Rust
 
 - [The Rust Programming Language][the-rust-programming-language]
+- [Rust Audio][rust-audio]
 
 # WebAssembly
 
@@ -33,6 +35,7 @@
 - [GridSound DAW][gridsound]
 - [Amped Studio 2][amped-studio-2]
 - [LMMS][lmms]
+- [Soundation][soundation]
 
 # MIDI
 
@@ -50,12 +53,9 @@
 
 - [Canvas API][canvas-api]
 
-# Other
+# Events
 
-- [Web Audio Modules][web-audio-modules]
-- [Soundation][soundation]
 - [The Web Audio Conference][web-audio-conf]
-- [Rust Audio][rust-audio]
 
 <!-- References -->
 [mdn-web-audio-api-docs]: https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
