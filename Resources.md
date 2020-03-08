@@ -57,6 +57,10 @@
 
 - [The Web Audio Conference][web-audio-conf]
 
+# DSP
+
+-  [Useful Links for DSP and Audio Programming][useful-links-for-dsp-and-audio-programming]
+
 <!-- References -->
 [mdn-web-audio-api-docs]: https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
 [mdn-web-audio-examples]: https://github.com/mdn/webaudio-examples
@@ -84,3 +88,4 @@
 [rust-audio]: https://rust.audio/
 [web-components]: https://developer.mozilla.org/en-US/docs/Web/Web_Components
 [canvas-api]: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
+[useful-links-for-dsp-and-audio-programming]: https://rust-audio.discourse.group/t/useful-links-for-dsp-and-audio-programming/91
