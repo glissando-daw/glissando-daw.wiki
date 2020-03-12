@@ -25,4 +25,4 @@
 - Version control
 - Native plugins loader
 - Graphics backend (canvas for web, opengl for native)
-= Canvas-rendered web components
+- Canvas-rendered web components
