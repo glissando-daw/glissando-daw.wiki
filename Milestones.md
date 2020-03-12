@@ -24,5 +24,5 @@
 - Real-time collaboration
 - Version control
 - Native plugins loader
-- Graphics backend (canvas for web, opengl for native)
+- Graphics backend (Canvas for web, OpenGL for native)
 - Canvas-rendered web components
