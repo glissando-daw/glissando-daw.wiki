@@ -1,23 +1,25 @@
 # MVP
 
-## Sample project
-## Architecture design
-## UI design
-## Write synth plugin
-## Write delay plugin
-## Clip workflow à la Ableton Live
-## More plugins (reverb, sampler, etc.)
+- Sample project
+- Architecture design
+- UI design
+- Write synth plugin
+- Write delay plugin
+- Clip workflow à la Ableton Live
+- More plugins (reverb, sampler, etc.)
 
 # Backlog
 
-## Add AudioWorklet support to Firefox
-## Convert app into a PWA
-## Make app decentralized
-## Electron app
-## WebRTC MIDI controller
-## Plugins marketplace
-## AI music composer
-## Social platform (SoundCloud clone)
-## Real-time collaboration
-## Version control
-## Native plugins loader
+- Add AudioWorklet support to Firefox
+- Convert app into a PWA
+- Make app decentralized
+- Electron app
+- WebRTC MIDI controller
+- Plugins marketplace
+- AI music composer
+- Social platform (SoundCloud clone)
+- Real-time collaboration
+- Version control
+- Native plugins loader
+- Graphics backend (canvas for web, opengl for native)
+= Canvas-rendered web components
