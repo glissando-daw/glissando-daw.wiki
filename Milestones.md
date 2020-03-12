@@ -5,6 +5,9 @@
 - UI design
 - Write synth plugin
 - Write delay plugin
+
+# Post MVP
+
 - Clip workflow à la Ableton Live
 - More plugins (reverb, sampler, etc.)
 
