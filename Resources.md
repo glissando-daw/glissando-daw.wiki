@@ -1,21 +1,23 @@
-# JS
+# Resources
+
+## JS
 
 - [A re-introduction to JavaScript (JS tutorial)][a_re-introduction_to_JavaScript]
 - [Inheritance and the prototype chain][inheritance_and_the_prototype_chain]
 - [You Don't Know: JS][ydkjs]
 
-# Web Audio
+## Web Audio
 
 - [MDN Web Audio API Docs][mdn-web-audio-api-docs]
 - [MDN Web Audio Examples][mdn-web-audio-examples]
 - [Web Audio Modules][web-audio-modules]
 
-# Rust
+## Rust
 
 - [The Rust Programming Language][the-rust-programming-language]
 - [Rust Audio][rust-audio]
 
-# WebAssembly
+## WebAssembly
 
 - [WebAssembly][web-assembly]
 - [MDN WebAssembly Docs][mdn-webassembly-docs]
@@ -24,42 +26,44 @@
 - [Made with WebAssembly][made-with-webassembly]
 - [Wasm By Example][wasm-by-example]
 
-# VST
+## VST
 
 - [Steinberg Developers][steinberg-developers]
 - [vst-rs][vst-rs]
 - [The JUCE cross-platform C++ framework][juce]
 
-# DAW
+## DAW
 
 - [GridSound DAW][gridsound]
 - [Amped Studio 2][amped-studio-2]
 - [LMMS][lmms]
 - [Soundation][soundation]
 
-# MIDI
+## MIDI
 
 - [Web MIDI API][web-midi-api]
 
-# Synths
+## Synths
 
 - [Learning Synths][learning-synths]
 
-# Web Components
+## Web Components
 
 - [Web Components][web-components]
 
-# Canvas
+## Canvas
 
 - [Canvas API][canvas-api]
 
-# Events
+## Events
 
 - [The Web Audio Conference][web-audio-conf]
 
-# DSP
+## DSP
 
--  [Useful Links for DSP and Audio Programming][useful-links-for-dsp-and-audio-programming]
+- [Useful Links for DSP and Audio Programming][useful-links-for-dsp-and-audio-programming]
+- [The Art of VA Filter Design][va-filter-design]
+- [The Scientist and Engineer's Guide to Digital Signal Processing][dspguide]
 
 <!-- References -->
 [mdn-web-audio-api-docs]: https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
@@ -89,3 +93,5 @@
 [web-components]: https://developer.mozilla.org/en-US/docs/Web/Web_Components
 [canvas-api]: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
 [useful-links-for-dsp-and-audio-programming]: https://rust-audio.discourse.group/t/useful-links-for-dsp-and-audio-programming/91
+[va-filter-design]: https://www.native-instruments.com/fileadmin/ni_media/downloads/pdf/VAFilterDesign_1.1.1.pdf
+[dspguide]: http://www.dspguide.com/pdfbook.htm
