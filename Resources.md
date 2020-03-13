@@ -64,6 +64,7 @@
 - [Useful Links for DSP and Audio Programming][useful-links-for-dsp-and-audio-programming]
 - [The Art of VA Filter Design][va-filter-design]
 - [The Scientist and Engineer's Guide to Digital Signal Processing][dspguide]
+- [SciPy][scipy]
 
 <!-- References -->
 [mdn-web-audio-api-docs]: https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
@@ -95,3 +96,4 @@
 [useful-links-for-dsp-and-audio-programming]: https://rust-audio.discourse.group/t/useful-links-for-dsp-and-audio-programming/91
 [va-filter-design]: https://www.native-instruments.com/fileadmin/ni_media/downloads/pdf/VAFilterDesign_1.1.1.pdf
 [dspguide]: http://www.dspguide.com/pdfbook.htm
+[scipy]: https://www.scipy.org/
