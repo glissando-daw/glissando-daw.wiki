@@ -18,11 +18,13 @@
 - Make app decentralized
 - Electron app
 - WebRTC MIDI controller
-- Plugins marketplace
+- Plugins marketplace, distribution platform
 - AI music composer
 - Social platform (SoundCloud clone)
 - Real-time collaboration
 - Version control
 - Native plugins loader
 - Graphics backend (Canvas for web, OpenGL for native)
-- Canvas-rendered web components
+- Cross platform canvas-rendered web components design library
+- Cloud-based hosting for assets
+- Presets/suggestion machine learning assistant
