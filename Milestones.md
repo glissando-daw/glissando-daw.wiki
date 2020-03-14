@@ -3,13 +3,18 @@
 - Sample project
 - Architecture design
 - UI design
-- Write synth plugin
-- Write delay plugin
+- Synth plugin
+- Multi-track
+- Project persistency
 
 # Post MVP
 
 - Clip workflow à la Ableton Live
-- More plugins (reverb, sampler, etc.)
+- More plugins (reverb, sampler, eq)
+- MIDI editor
+- Sends and receives
+- Automation
+- Documentation
 
 # Backlog
 
