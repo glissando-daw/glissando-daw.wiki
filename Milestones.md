@@ -4,13 +4,14 @@
 - Architecture design
 - UI design
 - Synth plugin
-- Multi-track
+- Mixer
 - Project persistency
 
 # Post MVP
 
 - Clip workflow à la Ableton Live
 - More plugins (reverb, sampler, eq)
+- MIDI controller
 - MIDI editor
 - Sends and receives
 - Automation
