@@ -34,4 +34,4 @@
 - Cross platform canvas-rendered web components design library
 - Cloud-based hosting for assets
 - Presets/suggestion machine learning assistant
-- Raspberry Pi Synth
+- Raspberry Pi support
