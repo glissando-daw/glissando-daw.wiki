@@ -29,7 +29,7 @@
 - Social platform (SoundCloud clone)
 - Real-time collaboration
 - Version control
-- Native plugins loader
+- Native binary plugins loader
 - Graphics backend (Canvas for web, OpenGL for native)
 - Cross platform canvas-rendered web components design library
 - Cloud-based hosting for assets
