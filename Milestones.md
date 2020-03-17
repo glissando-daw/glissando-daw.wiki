@@ -33,5 +33,5 @@
 - Graphics backend (Canvas for web, OpenGL for native)
 - Cross platform canvas-rendered web components design library
 - Cloud-based hosting for assets
-- Presets/suggestion machine learning assistant
+- Presets/suggestions recommender
 - Raspberry Pi support
