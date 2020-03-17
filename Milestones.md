@@ -19,10 +19,10 @@
 
 # Backlog
 
-- Add AudioWorklet support to Firefox
-- Convert app into a PWA
-- Make app decentralized
-- Electron app
+- AudioWorklet support to Firefox
+- PWA
+- Decentralization
+- Electron
 - WebRTC MIDI controller
 - Plugins marketplace, distribution platform
 - AI music composer
@@ -31,7 +31,7 @@
 - Version control
 - Native binary plugins loader
 - Graphics backend (Canvas/WebGL/WebGPU for web, Open GL/Vulkan for native)
-- Cross platform canvas-rendered web components design library
-- Cloud-based hosting for assets
+- Canvas-rendered web components design library
+- Cloud-based asset hosting
 - Presets/suggestions recommender
-- Raspberry Pi support
+- Raspberry Pi
