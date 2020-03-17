@@ -30,7 +30,7 @@
 - Real-time collaboration
 - Version control
 - Native binary plugins loader
-- Graphics backend (Canvas for web, OpenGL for native)
+- Graphics backend (Canvas for web, Vulkan for native)
 - Cross platform canvas-rendered web components design library
 - Cloud-based hosting for assets
 - Presets/suggestions recommender
