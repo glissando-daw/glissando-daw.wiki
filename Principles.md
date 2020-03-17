@@ -2,3 +2,4 @@
 - Leverage the platform (e.g. Web Audio)
 - Experiment with new technology (e.g. decentralization, etc.)
 - Cross-platform, universal
+- As modern as possible
