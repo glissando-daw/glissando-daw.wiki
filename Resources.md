@@ -46,6 +46,7 @@
 ## Synths
 
 - [Learning Synths][learning-synths]
+- [Synth Secrets][synth-secrets]
 
 ## Web Components
 
@@ -97,3 +98,4 @@
 [va-filter-design]: https://www.native-instruments.com/fileadmin/ni_media/downloads/pdf/VAFilterDesign_1.1.1.pdf
 [dspguide]: http://www.dspguide.com/pdfbook.htm
 [scipy]: https://www.scipy.org/
+[synth-secrets]: https://www.soundonsound.com/series/synth-secrets
