@@ -11,6 +11,7 @@
 - [MDN Web Audio API Docs][mdn-web-audio-api-docs]
 - [MDN Web Audio Examples][mdn-web-audio-examples]
 - [Web Audio Modules][web-audio-modules]
+- [Audio Worklet Design Pattern][audio-worklet-design-pattern]
 
 ## Rust
 
@@ -99,3 +100,4 @@
 [dspguide]: http://www.dspguide.com/pdfbook.htm
 [scipy]: https://www.scipy.org/
 [synth-secrets]: https://www.soundonsound.com/series/synth-secrets
+[audio-worklet-design-pattern]: https://developers.google.com/web/updates/2018/06/audio-worklet-design-pattern
