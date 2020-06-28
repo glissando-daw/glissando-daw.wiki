@@ -12,6 +12,7 @@
 - [MDN Web Audio Examples][mdn-web-audio-examples]
 - [Web Audio Modules][web-audio-modules]
 - [Audio Worklet Design Pattern][audio-worklet-design-pattern]
+- [Audio Worklet | WebAudio Samples][audio-worklet-web-audio-samples]
 
 ## Rust
 
@@ -101,3 +102,4 @@
 [scipy]: https://www.scipy.org/
 [synth-secrets]: https://www.soundonsound.com/series/synth-secrets
 [audio-worklet-design-pattern]: https://developers.google.com/web/updates/2018/06/audio-worklet-design-pattern
+[audio-worklet-web-audio-samples]: https://googlechromelabs.github.io/web-audio-samples/audio-worklet/
