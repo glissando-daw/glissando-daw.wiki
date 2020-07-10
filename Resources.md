@@ -69,6 +69,7 @@
 - [The Scientist and Engineer's Guide to Digital Signal Processing][dspguide]
 - [SciPy][scipy]
 - [More Awesome Music DSP][awesome-musicdsp]
+- [Computational Music Synthesis][computational-music-synthesis]
 
 <!-- References -->
 
@@ -106,3 +107,4 @@
 [audio-worklet-design-pattern]: https://developers.google.com/web/updates/2018/06/audio-worklet-design-pattern
 [audio-worklet-web-audio-samples]: https://googlechromelabs.github.io/web-audio-samples/audio-worklet/
 [awesome-musicdsp]: https://github.com/olilarkin/awesome-musicdsp
+[computational-music-synthesis]: https://cs.gmu.edu/~sean/book/synthesis/
