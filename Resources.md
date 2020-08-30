@@ -40,6 +40,7 @@
 - [Amped Studio 2][amped-studio-2]
 - [LMMS][lmms]
 - [Soundation][soundation]
+- [syne.studio][syne-studio]
 
 ## MIDI
 
@@ -108,3 +109,4 @@
 [audio-worklet-web-audio-samples]: https://googlechromelabs.github.io/web-audio-samples/audio-worklet/
 [awesome-musicdsp]: https://github.com/olilarkin/awesome-musicdsp
 [computational-music-synthesis]: https://cs.gmu.edu/~sean/book/synthesis/
+[syne-studio]: https://syne.studio
