@@ -72,6 +72,10 @@
 - [More Awesome Music DSP][awesome-musicdsp]
 - [Computational Music Synthesis][computational-music-synthesis]
 
+## Other
+
+- [noise.sh][noise-sh]
+
 <!-- References -->
 
 [mdn-web-audio-api-docs]: https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
@@ -110,3 +114,4 @@
 [awesome-musicdsp]: https://github.com/olilarkin/awesome-musicdsp
 [computational-music-synthesis]: https://cs.gmu.edu/~sean/book/synthesis/
 [syne-studio]: https://syne.studio
+[noise-sh]: https://noise.sh
