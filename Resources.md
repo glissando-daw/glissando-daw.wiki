@@ -13,6 +13,7 @@
 - [Web Audio Modules][web-audio-modules]
 - [Audio Worklet Design Pattern][audio-worklet-design-pattern]
 - [Audio Worklet | WebAudio Samples][audio-worklet-web-audio-samples]
+- [Web Audio API performance and debugging notes][web-audio-perf]
 
 ## Rust
 
@@ -115,3 +116,4 @@
 [computational-music-synthesis]: https://cs.gmu.edu/~sean/book/synthesis/
 [syne-studio]: https://syne.studio
 [noise-sh]: https://noise.sh
+[web-audio-perf]: https://padenot.github.io/web-audio-perf/
